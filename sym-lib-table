@@ -1,0 +1,2 @@
+(sym_lib_table (version 7)
+  (lib (name "oscar")(type "KiCad")(uri "${KIPRJMOD}/lib/oscar.kicad_sym")(options "")(descr "Composants LCSC de la carte OSCAR-13")))

@@ -1,0 +1,12 @@
+# KiCad : fichiers locaux et temporaires
+*.lck
+*.kicad_prl
+*-backups/
+.history/
+_autosave-*
+~*
+*_drc_violations.json
+fp-info-cache
+
+# macOS
+.DS_Store
